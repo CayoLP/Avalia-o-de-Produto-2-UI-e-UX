@@ -1,0 +1,11 @@
+{
+  "name": "Receitas Culinarias",
+  "short_name": "Receitas",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFF8F1",
+  "theme_color": "#D35400",
+  "description": "Aplicativo Flutter para consulta e cadastro de receitas culinarias.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false
+}
